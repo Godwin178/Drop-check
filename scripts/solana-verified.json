@@ -1,0 +1,119 @@
+[
+  {
+    "symbol": "JUP",
+    "project": "Jupiter",
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "source": "known",
+    "decimals": 6,
+    "onChainName": "Jupiter",
+    "onChainSymbol": "JUP",
+    "pass": true,
+    "reason": "ok"
+  },
+  {
+    "symbol": "JTO",
+    "project": "Jito",
+    "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+    "source": "known",
+    "decimals": 9,
+    "onChainName": "JITO",
+    "onChainSymbol": "JTO",
+    "pass": true,
+    "reason": "ok"
+  },
+  {
+    "symbol": "W",
+    "project": "Wormhole",
+    "mint": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
+    "source": "known",
+    "decimals": 6,
+    "onChainName": "Wormhole Token",
+    "onChainSymbol": "W",
+    "pass": true,
+    "reason": "ok"
+  },
+  {
+    "symbol": "TNSR",
+    "project": "Tensor",
+    "mint": "TNSRxcUxoT9xBG3de7PiJyTDYu7kskLqcpddxnEJAS6",
+    "source": "known",
+    "decimals": 9,
+    "onChainName": "Tensor",
+    "onChainSymbol": "TNSR",
+    "pass": true,
+    "reason": "ok"
+  },
+  {
+    "symbol": "MEW",
+    "project": "cat in a dogs world",
+    "mint": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+    "source": "known",
+    "decimals": 5,
+    "onChainName": "cat in a dogs world",
+    "onChainSymbol": "MEW",
+    "pass": true,
+    "reason": "ok"
+  },
+  {
+    "symbol": "KMNO",
+    "project": "Kamino",
+    "mint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suEa9sS",
+    "pass": false,
+    "reason": "getAccountInfo: {\"code\":-32602,\"message\":\"Invalid param: WrongSize\"}"
+  },
+  {
+    "symbol": "DRIFT",
+    "project": "Drift Protocol",
+    "mint": "DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7",
+    "source": "dexscreener-discovery",
+    "decimals": 6,
+    "onChainName": "Drift",
+    "onChainSymbol": "DRIFT",
+    "pass": true,
+    "reason": "ok"
+  },
+  {
+    "symbol": "CLOUD",
+    "project": "Sanctum",
+    "mint": "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu",
+    "source": "dexscreener-discovery",
+    "decimals": 9,
+    "onChainName": "Sanctum",
+    "onChainSymbol": "SANC",
+    "pass": false,
+    "reason": "symbol mismatch: on-chain \"SANC\""
+  },
+  {
+    "symbol": "IO",
+    "project": "io.net",
+    "mint": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K",
+    "source": "dexscreener-discovery",
+    "decimals": 8,
+    "onChainName": "IO",
+    "onChainSymbol": "IO",
+    "pass": true,
+    "reason": "ok"
+  },
+  {
+    "symbol": "ZEX",
+    "project": "Zeta Markets",
+    "mint": "ZEXy1pqteRu3n13kdyh4LwPQknkFk3GzmMYMuNadWPo",
+    "source": "dexscreener-discovery",
+    "decimals": 6,
+    "onChainName": "Zeta",
+    "onChainSymbol": "ZEX",
+    "pass": true,
+    "reason": "ok"
+  },
+  {
+    "symbol": "DBR",
+    "project": "deBridge",
+    "mint": "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5",
+    "source": "dexscreener-discovery",
+    "decimals": 6,
+    "onChainName": "deBridge",
+    "onChainSymbol": "DBR",
+    "pass": true,
+    "reason": "ok"
+  }
+]
